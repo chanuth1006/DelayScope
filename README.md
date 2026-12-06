@@ -6,6 +6,7 @@ DelayScope is an exploratory data analytics project that uses historical Brazili
 
 ## Project overview
 
+DelayScope is my first data analytics project as part of my learning journey towards Data Science. As a Transport Management and Logistics Engineering undergraduate at the University of Moratuwa, I developed this project to apply the knowledge gained through LinkedIn Learning and Kaggle courses to a real-world problem within my academic domain. The project aims to connect data analytics with transportation, logistics and supply chain management while developing practical analytical skills.
 The project analyses **95,082 cleaned delivered orders** from the Olist Brazilian E-Commerce Public Dataset. It combines delivery timestamps, customer locations, order item information, freight charges and customer reviews into a single order-level analytical dataset.
 
 ## Research questions
