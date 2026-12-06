@@ -20,16 +20,23 @@ An additional logistics analysis compares approval, dispatch and transit duratio
 
 ## Dataset
 
-Source: [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce).
+This project uses the Olist Brazilian E-Commerce
+Public Dataset, available on Kaggle.
 
-| Dataset | Purpose |
-|---|---|
-| Orders | Delivery timestamps and order status |
-| Customers | Customer location information |
-| Order items | Order value, freight charges and item quantities |
-| Order reviews | Customer satisfaction scores |
+[Download the original dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
-The raw data is obtained from the original dataset rather than redistributed with this project.
+The raw CSV files are not included in this repository
+to keep the repository lightweight.
+
+Create a folder named `data` in the project directory
+and place the following files inside:
+
+- `olist_orders_dataset.csv`
+- `olist_customers_dataset.csv`
+- `olist_order_items_dataset.csv`
+- `olist_order_reviews_dataset.csv`
+
+All credit for the original dataset belongs to Olist.
 
 ## Tools and techniques
 
@@ -130,9 +137,10 @@ DelayScope/
 ├── DelayScope_Analysis.ipynb
 ├── README.md
 ├── requirements.txt
+├── LICENSE
 ├── .gitignore
 ├── images/
-└── data/                  # Create locally; CSV files not included
+└── data/    # Create locally; not included on GitHub
 ```
 
 ## How to run
@@ -163,3 +171,9 @@ The notebook was saved with Python 3.13.9. Dependency versions are not pinned he
 ## Project purpose
 
 This project was developed to apply Python and Pandas to a real-world logistics problem and develop practical skills in data analytics, supply chain analytics and data-driven decision-making.
+
+## Licence
+
+The original code in this project is licensed under the MIT License.
+
+The Olist dataset is subject to its own licensing terms, available on the original Kaggle dataset page.
